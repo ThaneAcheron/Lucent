@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Lucent.Architect/Lucent.Architect.csproj" />
+  <Project Path="Lucent.Extensions/Lucent.Extensions.csproj" />
+  <Project Path="Lucent.Infrastructure/Lucent.Infrastructure.csproj" />
+  <Project Path="Lucent.Tests/Lucent.Tests.csproj" />
+  <Project Path="Lucent.Kernel/Lucent.Kernel.csproj" />
+</Solution>
